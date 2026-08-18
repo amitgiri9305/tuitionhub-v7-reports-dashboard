@@ -2,7 +2,7 @@ import React,{useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import './style.css';
 
-const API='http://localhost:5000/api';
+const API='https://tuitionhub-backend.onrender.com/api';
 const money=n=>'₹'+Number(n||0).toLocaleString('en-IN');
 const today=()=>new Date().toISOString().slice(0,10);
 const token=()=>localStorage.getItem('tuitionhub_token');
